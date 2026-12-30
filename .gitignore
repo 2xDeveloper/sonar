@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# searches and saved reports stay on your own computer
+data/
+reports/
